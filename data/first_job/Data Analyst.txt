@@ -1,0 +1,27 @@
+¡Únete a nuestro equipo y crea soluciones innovadoras para un mundo en constante cambio!
+
+Sobre nosotros: En Seguros SURA, estamos siempre en movimiento, adaptándonos a los cambios rápidos de nuestra sociedad. Buscamos personas apasionadas y comprometidas que quieran crecer con nosotros y enfrentar juntos los desafíos del futuro.
+
+¿Qué harás en este rol?
+Como Data Analyst, serás el encargado/a de ejecutar, proponer y realizar mejoras a los procesos de extracción, procesamiento y análisis de grandes volúmenes de datos de distintas fuentes, participando en: automatización de reportes, dashboards y flujos de trabajo, para entregar información oportuna, confiable y pertinente que permita realizar analítica descriptiva, diagnóstico y predictiva, contribuyendo a la toma de decisiones basadas en datos de la vicepresidencia y stakeholders y al cumplimiento de objetitos estratégicos de la compañía. Colaborará estrechamente con áreas como: Gobierno de Datos, Arquitectura, TI, Finanzas, Capacidades, Marketing y Ventas, entre otras.
+
+Tus responsabilidades:
+Proponer, diseñar y realizar analítica descriptiva, diagnóstico y, predictiva cuando aplique, de diferentes líneas de negocio en formato de reportes, informes, dashboards u otro producto, creando valor para la toma de decisiones internas o de stakeholders que ayuden a cumplir los objetivos previamente definidos.
+Procesar grandes volúmenes de información estructurada (principalmente) y no estructurada que se almacena on-premise y cloud, mediante lenguajes de programación como SQL y Python, entregando productos de datos (bases de datos, reportes, informes) para gestionar de forma eficiente la toma de decisiones interna o de la organización.
+Realizar la implementación de automatizaciones en procesos de datos mediante herramientas disponibles en Microsoft/Azure, para contribuir a la eficiencia en la gestión del equipo (rapidez, disponibilidad, etc).
+Generar, monitorear y/o disponer (según corresponda) paneles/dashboards en PowerBI, según requerimientos del área o de stakeholders de la compañía para disponibilizar información para toma de decisiones de la compañía.
+Realizar carga y gestionar disponibilidad de bases de datos externas adquiridas por la compañía, tales como Registro Nacional de Vehículos Motorizados (RNVM), Empresas, Bienes Raíces, entre otras, con el objetivo de enriquecer la información interna de la compañía, aumentando su valor agregado y pudiendo responder de forma eficiente a interrogantes del negocio.
+
+Lo que buscamos:
+Formación: Ingeniería Industrial, Ingeniería Comercial, Información y Control de Gestión, Ciencias de la Computación, Ingeniería Matemática/Estadística.
+Experiencia: Experiencia previa en áreas de Data Analytics / Business Intelligence / Data Engineering / Data Science
+
+Habilidades técnicas:
+Lenguaje SQL Avanzado (Excluyente)
+Lenguaje Python Avanzado + Librerías Data Analysis (Excluyente)
+PowerBI Intermedio (Excluyente)
+Procesamiento de Datos en Cloud: GCP, Azure o AWS (Excluyente)
+DataBricks (Deseable)
+Ingeniería de Datos: Modelamiento, ETL (Deseable)
+Automatización: Librerías Python, PowerAutomate (Deseable)
+Conocimientos DataOps (Deseable)

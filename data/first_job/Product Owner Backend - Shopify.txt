@@ -1,0 +1,23 @@
+Somos Forus, empresa líder de retail omnicanal en Chile, Colombia, Perú y Uruguay. Contamos con más de cuarenta años de historia y un portafolio de más de veinte marcas, tales como CAT, Columbia, Vans, Under Armour, Rockford, Hush Puppies ¡Y muchas más!
+
+Nuestra misión es contribuir a la felicidad de las personas, inspirándolas a vivir de una forma más sana, activa y sustentable, por lo que nos declaramos #consumerfanatic.
+
+Si al igual que nosotros(as) vibras con el mundo de las ventas, marketing, personas e innovación y te entusiasma formar parte de un equipo colaborativo, un entorno laboral dinámico, donde cada día es emocionante y lleno de desafíos, ¡Entonces este es el lugar ideal para ti!
+
+Buscamos a nuestro próximo/a Product Owner Backend, quién será responsable de:
+Ser responsable de la mejora continua de los procesos del área.
+Planificar, gestionar y controlar los recursos y actividades necesarias para garantizar el correcto desarrollo de los proyectos en tiempo, calidad, alcance, costo y satisfacción del cliente.
+Evaluar la viabilidad de requerimientos generados por el negocio y por TI, en relación con la Gerencia Digital.
+Servir de eje de comunicación del equipo de trabajo hacia los usuarios, empresas relacionadas y participantes del proyecto.
+Realizar seguimiento y generar informes del avance de los proyectos asignados.
+Capacitar a los stakeholders con las diferentes herramientas de uso interno (Shopify)
+Mejorar o ampliar la facilidad de uso y funcionalidad de páginas web y aplicaciones existentes.
+
+Perfil deseado
+Contar con estudios de Ingeniería Civil, Informática o carreras afines.
+Contar con al menos 1año de experiencia en cargos similares.
+Excel avanzado.
+Inglés intermedio.
+Manejo plataforma Shopify.
+Conocimiento de metodologías de gestión de proyectos: Agile y PMP.
+Conocimientos técnicos básicos: Postman, Python, Bases de datos (general SQL), tecnologías Web y Cloud e integraciones de sistemas.

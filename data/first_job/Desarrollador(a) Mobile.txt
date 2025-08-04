@@ -1,0 +1,38 @@
+¿Quieres desarrollar tu carrera profesional? 
+BBVA es una empresa global con más de 160 años de historia que opera en más de 25 países en los que damos servicio a más de 80 millones de clientes. Somos más de 121.000 profesionales que trabajamos en equipos multidisciplinares y de perfiles tan diversos como financieros, expertos jurídicos, científicos de datos, desarrolladores, ingenieros o diseñadores.
+
+Nuestra gente marca la diferencia en nuestro éxito.
+
+¿Qué estamos buscando?
+Requisitos:
+Carrera Profesional. Ingenieria de sistemas o afines
+Certificaciones: AGILE (SM / DEVELOPER).
+Bases de datos: relacionales (oracle) / no relacionales (mongodb)
+Años de Experiencia: 2 años
+Experiencia Especifica ( Desarrollo de software)
+
+Lenguajes de Programación:
+Test unitarios (TDD)
+Conocimiento en Git
+Conocimiento de web componentes (angular/polymer/lit, afines.)
+Conocimiento de apps híbridas
+CSS / SASS
+Javascript
+Api restful y Json
+
+NATIVO
+Android
+Ios
+
+Funciones:
+Facilitar las reuniones de Refinamiento de Proyectos, dando soporte al Scrum Master, Teach Leader y Product Ownes en la atención de los MVPs bajo los lineamientos definidos por la SDA y CEA.
+Recibir el traspaso del alcance del proyecto realizado en el refinamiento, para registrar los compromisos por cada MVP a desarrollar durante el Q.
+Preparar , ejecutar y elaborar la documentación de los casos de pruebas de acuerdo a los requisitos funcionales y técnicos del proyecto y Brindar el soporte para el pase a producción de los componentes desarrollados.
+Dar soporte post producción a los desarrollos desplegados.
+Elaborar manuales o guias de las soluciones implementadas para ser compartidas con otros equipos.
+Aplicar los lineamientos definidos por la Fábrica Digital, brindado soporte al desarrollo de los proyectos bajo los estándares y lineamientos que aseguren tener entregables de calidad.
+Cumplir con el marco de trabajo ágil en el desarrollo de los proyectos, promoviendo los principios y valores ágiles dentro del equipo de trabajo.
+Brindar asesoría al equipo en limitantes técnicos para el desarrollo del proyecto
+Brindar soporte en la comunicación de actividades claves del proyecto que deben cumplirse de manera transversal entre diferentes equipo.
+Participar en las ceremonias Synchro con los equipos de Solution Development que necesiten del expertise de los equipos Reliability.
+Y otras funciones propias del cargo o que su jefe inmediato le asigne. 

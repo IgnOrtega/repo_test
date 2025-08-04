@@ -1,0 +1,26 @@
+En Esmax estamos en búsqueda de un/a Analista de Gestión de Información (contrato externo) que sea capaz de realizar la generación y limpieza de datos utilizando Power BI y SQL, creación de nuevos reportes corporativos y mejora continua. Interacción y levantamiento de necesidades con las diversas unidades de negocio a través de habilidades blandas y de negociación. Debe comprender la necesidad del cliente, definir las conexiones y datos necesarios de los diversos sistemas de la compañía para apoyar la toma de decisiones estratégicas del negocio. Ser proactivo y organizado.
+
+Responsabilidades:
+Apoyar en la metodología, forma, limpieza y distribución de los datos para construir y optimizar bases de análisis y gestión que permitan una mayor comprensión del negocio.
+Mantener actualizados y con buen rendimiento los Data Warehouse y Data Lake de la compañía, centralizando y consolidando los datos de los sistemas para generar reportes integrados y oportunos que satisfagan las necesidades de la compañía.
+Realizar análisis continuo de los procesos operacionales y comerciales, comprendiendo su composición y estructura para proponer metodologías de análisis y registro de datos con la calidad, detalle y fluidez que la organización requiere.
+Apoyar en los procesos de recolección, generación y administración de datos, incluyendo su distribución y lógicas.
+Consolidar y sistematizar información de resultados y reportes de gestión para las distintas áreas de la compañía.
+Mantener actualizada la información de BI para visualizar indicadores automáticos claves y relevantes para la gestión de la empresa.
+Elaborar periódicamente informes de gestión eficientes y oportunos mediante el seguimiento de variables críticas para la óptima gestión del área.
+Trabajar con el equipo de proyectos y TI para la mantención y mejora continua de las herramientas de gestión.
+Velar por la calidad y consistencia de la información de gestión que se genera.
+
+Jornada: Completa.
+Ubicación: Oficina de Servicios (Comuna Las Condes).
+
+Somos una empresa comprometida con la protección de los datos personales, y por ello resguardaremos la información que nos entregues de acuerdo con la normativa vigente y con lo señalado en nuestra Política de Privacidad.
+
+Si te interesa trabajar en una empresa cercana ¡Postula con nosotros!
+
+Perfil deseado
+Titulado de Ingeniería civil industrial, informática, de sistemas o procesos.
+Dominio de herramientas: Office avanzado (Excel avanzado, tablas dinámicas, macros y más funciones). Power BI (intermedio con conocimientos DAX). Conocimiento avanzado SQL.
+Experiencia en estadística y/o análisis de información.
+Análisis de datos, integración con distintas fuentes y generación de insights.
+Deseable: Manejos de ETL, manejo de bases de datos y especialización en análisis de datos.

@@ -1,0 +1,44 @@
+Analista de beneficios estatales.
+
+Randstad, consultora multinacional líder en soluciones de Recursos Humanos, presente en 39 países y con 4.400 oficinas en el mundo requiere contratar a un Analista de Datos e Inteligencia de Negocios. para un importante cliente del rubro previsional
+
+Funciones:
+
+Generar modelos automatizados para controlar datos de los distintos procesos a su cargo de la Gerencia de Operaciones y Beneficios, a través de sistemas propios o Sonda, con el fin de asegurar que la integridad y consistencia de los datos que se transmiten en todos los archivos a otras entidades internas y externas.
+
+Analizar procesos de la Gerencia de Operaciones y Beneficios y su normativa asociada, con la finalidad de incorporar validaciones indicadas y asegurar un correcto otorgamiento de los beneficios previsionales a nuestros afiliados.
+
+Dar respuesta a los requerimientos de información de los beneficios previsionales, generando instancias de comunicación con áreas relacionadas al proceso (internas y externas) a fin de entregar los datos y lograr acuerdos qué faciliten y mejoren los procesos desde el origen.
+
+Gestionar implementaciones, cambios y mantención en el sistema AFP.NET, por medio del levantamiento de requerimientos al proveedor Sonda, a fin corregir los problemas existentes en el sistema o incorporar nuevas mejoras.
+
+Mantener control de los indicadores definidos por el área, generando reportes, para dar cuenta interna de su gestión y mejoramiento continuo.
+Identificar necesidades de mejora continua en sus procesos, de acuerdo a las demandas por servicio manual, a fin de velar por la automatización de éstos.
+
+Levantar desviaciones en los procesos y flujos y participar en los planes de acción, por medio de la identificación de aspectos optimizables, a fin eficientar los procesos y mantener un control de los riesgos.
+
+Dar respuesta a los reclamos atingentes a los procesos del área, analizando los antecedentes de los casos consultados, a fin de cumplir con los requerimientos de los afiliados.
+Otras actividades encomendadas por la Jefatura, a fin de cumplir los objetivos del área.
+
+Requisitos:
+
+Titulado en Ingeniería Comercial, en Administración, Informática o Industrial.
+
+Experiencia en cargos similares. Ideal haber participado en proyecto de análisis de datos.
+
+Inteligencia de negocios y procesos de control de información.
+
+Gestión con proveedores tecnológicos.
+
+Datos adicionales:
+
+Renta líquida: 800.000.
+
+Proyecto de 2 meses con posible renovación.
+
+Lenguaje SQL.
+
+Excel intermedio-avanzado.
+
+Procedimientos almacenados, vistas, manejo de herramientas de Transformación de Datos (ETL).
+Esta oferta laboral se rige bajo la Ley Nº21.015 que incentiva la inclusión de personas con discapacidad al mundo laboral.

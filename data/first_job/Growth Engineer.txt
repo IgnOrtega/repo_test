@@ -1,0 +1,35 @@
+¡Únete al equipo de DataScope! 🚀
+
+¿Te apasiona experimentar, optimizar y escalar procesos de crecimiento en startups? ¿Eres alguien técnico, curioso y con hambre de impacto? Si disfrutas conectar datos, producto y usuarios para mover la aguja del crecimiento… esta oportunidad es para ti. 🙌
+
+En DataScope, somos una empresa chilena de SaaS que está revolucionando la forma en que las empresas gestionan sus operaciones en más de 40 países. Nuestra misión es simplificar procesos y automatizar tareas para que nuestros clientes trabajen de manera más eficiente. 🌎
+
+Responsabilidades
+🚀 Experimentar con canales de crecimiento: Diseñarás, implementarás y analizarás experimentos para atraer y activar nuevos usuarios.
+📊 Automatizar procesos de adquisición y retención: Usarás herramientas y código para automatizar flujos de crecimiento (onboarding, nurturing, lifecycle, etc).
+🧪 Analítica de producto y usuarios: Definirás e interpretarás métricas clave como activación, conversión, retención y LTV.
+🔧 Implementar soluciones low/no-code y código cuando haga falta: Trabajarás con herramientas como HubSpot, Segment, Zapier, Webflow, y también con código propio cuando sea necesario.
+🤝 Colaborar con Producto, Ventas y CS: Serás el puente entre áreas para ejecutar iniciativas que impulsen el crecimiento end-to-end.
+📈 Optimizar embudos y funnels: Identificarás cuellos de botella y oportunidades desde el primer contacto hasta el cierre y expansión.
+📥 Integraciones y automatizaciones: Crearás flujos que conecten nuestras plataformas internas con CRM, plataformas de marketing y otros sistemas.
+
+Competencias / Habilidades
+🧠 Perfil analítico: tomas decisiones basadas en datos, no en opiniones.
+🛠️ Conocimientos en programación (idealmente JavaScript, Python o SQL).
+⚙️ Familiaridad con herramientas como HubSpot, GA4, Mixpanel, Looker o similares.
+📐 Mentalidad de experimentación: pruebas A/B, hipótesis claras y ciclos cortos.
+🎯 Capacidad para estructurar e implementar experimentos de crecimiento.
+🧩 Pensamiento sistémico: puedes ver el crecimiento como un sistema interconectado.
+⏱️ Alta autonomía y gestión del tiempo.
+
+¡Suma puntos si tienes!
+🌍 Inglés o portugués (hablado y escrito).
+📈 Experiencia en startups o productos SaaS.
+👨‍💻 Experiencia con entornos low-code / no-code (Zapier, Make, Airtable, Webflow, etc).
+🎯 Experiencia previa en áreas de Growth, Marketing Técnico o Producto.
+
+¿Cuáles son las etapas del proceso de selección?
+Prueba técnica: desafío breve y práctico sobre tu forma de pensar, medir y actuar en Growth.
+Entrevista con nuestro equipo de People: Conocerte es clave para nosotros.
+Entrevista con nuestro Head of Growth: Para que conozcas más de los desafíos.
+Entrevista con nuestro CEO: Para alinear visión, expectativas y cultura.

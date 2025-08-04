@@ -1,0 +1,21 @@
+¡Súmate a nuestro equipo! En Kiosclub, empresa líder en retail de productos americanos, buscamos un/a profesional para asegurar el funcionamiento, desarrollo y mejora de nuestros sistemas tecnológicos, con foco en plataformas web, servidores, bases de datos y ciberseguridad.
+
+Principales responsabilidades:
+Desarrollar y mantener nuestras plataformas web y e-commerce (Shopify y Odoo).
+Administrar servidores (Linux/Windows), redes y servicios tecnológicos.
+Gestionar y optimizar bases de datos (MySQL, Oracle, SQL Server).
+Implementar buenas prácticas de ciberseguridad y protección de la información.
+Participar en proyectos tecnológicos bajo metodologías ágiles (Scrum, Kanban).
+Proponer mejoras continuas a nivel de sistemas y procesos internos.
+
+Formación:
+ Título profesional en Informática, Ingeniería en Computación, Sistemas o afín.
+
+Experiencia:
+2 años en roles similares. Deseable manejo de Shopify, Odoo y administración de servidores.
+
+Conocimientos deseables:
+Lenguajes web: HTML, CSS, JavaScript, PHP.
+Sistemas operativos: Linux y Windows.
+Bases de datos y seguridad informática.
+Virtualización y herramientas de monitoreo.

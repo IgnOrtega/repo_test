@@ -1,0 +1,26 @@
+¡Súmate a tu próximo desafío!
+Responsable de desarrollar y dar soporte al servicio de desarrollo de páginas web e integración aplicada, asegurando el cumplimiento de los estándares internos y los compromisos con clientes.
+
+Esto implica:
+Implementar soluciones mediante codificación y/o configuración en tecnologías específicas.
+Conocer herramientas, lenguajes de programación, estándares y tecnologías necesarias para el desarrollo.
+Traducir los diseños de la Arquitectura de Solución al lenguaje técnico requerido para su implementación.
+Aplicar los estándares de diseño y desarrollo definidos por Entel.
+Asegurar la continuidad operacional de los servicios desarrollados.
+
+¿Qué esperamos de ti?
+Formación: Ingeniería Industrial, Ingeniería Informática, ingeniería Electricidad, Ingeniería Electrónica.
+Experiencia deseable de 1 año en cargos en áreas similares
+
+Conocimientos (requisitos específicos):
+Lenguajes de programación: Javascript, HTML, PHP, CSS
+Databases: Mysql
+Herramientas de Desarrollo: WordPress
+Tecnologias:JavaScript, HTML, PHP, CSS, REST API y jQuery.
+Ejecución de Plan de QA.
+Ejecución de casos de prueba.
+Application Lifecycle Management (ALM) o similar.
+Suite Microsoft Windows, Suite Microsoft Office (MS Project - Visio)
+Jira.
+
+¡Te esperamos!

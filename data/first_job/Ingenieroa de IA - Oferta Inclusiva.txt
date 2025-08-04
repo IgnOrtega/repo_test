@@ -1,0 +1,26 @@
+Si sueñas con hacer de Santiago una mejor ciudad y contribuir a la vida de millones de personas diariamente, ¡Ser un (a) METRINO (A) es lo tuyo! 🚇 
+
+Súmate a Metro de Santiago, empresa con un marcado rol social en donde diariamente más de 4.500 personas trabajamos por acercar a las personas a vivir una mejor ciudad a través de un servicio de transporte seguro, confiable y respetuoso con el medioambiente. 
+
+Actualmente estamos viviendo el momento de mayor proyecto de expansión de nuestra historia, buscando ampliar nuestra red para acercar más servicios y cultura a las distintas comunas, aportando al desarrollo y la equidad territorial de sus habitantes. 
+
+Tú puedes ser parte de este propósito, integrándote a nuestra Gerencia Seguridad de la Información y Tecnología donde nos encontramos en búsqueda de un/a Ingeniero/a de Inteligencia Artificial.
+
+¿Qué esperamos de ti?
+Diseñar, desarrollar, entrenar e implementar modelos de inteligencia artificial que resuelvan problemas de negocio mediante el uso eficiente de datos, algoritmos y tecnologías de aprendizaje automático, contribuyendo a la innovación y mejora continua de procesos, productos y servicios.
+
+¿Qué tendrías que hacer?
+Desarrollar modelos de IA y machine learning para resolver desafíos específicos del negocio (predicción, clasificación, segmentación, optimización, etc.).
+Limpiar, transformar y procesar datos estructurados y no estructurados para su uso en modelos.
+Evaluar y seleccionar algoritmos adecuados según el caso de uso.
+Entrenar, validar y probar modelos, aplicando buenas prácticas de ML y MLOps.
+Colaborar con científicos de datos, ingenieros de datos y otros equipos técnicos para garantizar flujos de trabajo eficientes.
+Implementar modelos en entornos de producción (on-premise, nube o edge).
+Documentar procesos, experimentos y resultados de manera clara y reproducible.
+Participar en la exploración de nuevas tecnologías y metodologías de IA.
+Asegurar la calidad, equidad y ética en los modelos desarrollados.
+
+Perfil deseado
+Formación: Titulada/o en Ingeniería en Computación, Electrónica, Matemáticas, Física, Ciencia de datos o carreras afín.
+Experiencia: Desde 1 año de experiencia laboral. Deseable experiencia en desarrollo de modelos de IA o machine learning y experiencia en proyectos reales de modelado, implementación y monitoreo de modelos.
+Conocimientos: Deseable conocimiento en Programación en Python (como: pandas, scikit-learn, TensorFlow, PyTorch, etc.). Modelos de aprendizaje supervisado y no supervisado. Fundamentos de deep learning, NLP o visión computacional (según el foco del cargo). Manejo de bases de datos (SQL y NoSQL) y herramientas de versionado (Git). Deseable experiencia en MLOps, APIs REST y despliegue en servicios en la nube (AWS, GCP, Azure). Buenas prácticas de ingeniería de software.
